@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#5a0d18">
+
+  <!-- ============ SHARE PREVIEW (WhatsApp / Facebook / iMessage) ============
+       Link previews do NOT run JavaScript, so these lines are read directly.
+       When you put in the real data, update the title, description and image
+       here too. The image must be a full web address (https://...).        -->
+  <title>Rahul &amp; Priya — Wedding | 12 February 2027</title>
+  <meta name="description" content="Join us in celebrating the wedding of Rahul &amp; Priya in Jaipur, 10–13 February 2027.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Rahul &amp; Priya are getting married! 💍">
+  <meta property="og:description" content="Save the date — 12 February 2027, Jaipur. Tap for events, venue &amp; RSVP.">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1587271407850-8d438ca9fdf2?w=1200&h=630&fit=crop&q=75&auto=format">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <!-- ======================= END SHARE PREVIEW ======================= -->
+
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" id="favicon">
+  <link rel="apple-touch-icon" href="assets/favicon.svg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://images.unsplash.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Great+Vibes&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="is-loading">
+
+  <!-- Loading screen -->
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader__mandala" id="loaderMandala"></div>
+    <div class="loader__initials" id="loaderInitials"></div>
+  </div>
+
+  <!-- Navbar -->
+  <header class="nav" id="nav">
+    <a href="#home" class="nav__brand" id="navBrand"></a>
+    <button class="nav__toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navMenu">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav__menu" id="navMenu" aria-label="Main">
+      <a href="#story">Our Story</a>
+      <a href="#events">Events</a>
+      <a href="#venue">Venue</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#family">Family</a>
+      <a href="#rsvp" class="nav__cta">RSVP</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- 1. Hero -->
+    <section class="hero" id="home">
+      <div class="hero__bg" id="heroBg"></div>
+      <div class="hero__overlay"></div>
+      <div class="hero__mandala hero__mandala--tl" data-mandala></div>
+      <div class="hero__mandala hero__mandala--br" data-mandala></div>
+      <div class="hero__content">
+        <p class="hero__tagline" id="heroTagline"></p>
+        <h1 class="hero__names" id="heroNames"></h1>
+        <div class="divider divider--light" data-divider></div>
+        <p class="hero__subtitle" id="heroSubtitle"></p>
+        <p class="hero__date" id="heroDate"></p>
+        <p class="hero__city" id="heroCity"></p>
+      </div>
+      <a href="#countdown" class="hero__scroll" aria-label="Scroll down">
+        <span class="hero__mouse"><span></span></span>
+        <span class="hero__scroll-text">Scroll</span>
+      </a>
+    </section>
+
+    <!-- 2. Countdown -->
+    <section class="countdown section--maroon" id="countdown">
+      <div class="container">
+        <p class="eyebrow eyebrow--light reveal">Counting down to forever</p>
+        <div class="countdown__grid reveal" id="countdownGrid">
+          <div class="countdown__item"><span class="countdown__num" id="cdDays">0</span><span class="countdown__label">Days</span></div>
+          <div class="countdown__item"><span class="countdown__num" id="cdHours">0</span><span class="countdown__label">Hours</span></div>
+          <div class="countdown__item"><span class="countdown__num" id="cdMinutes">0</span><span class="countdown__label">Minutes</span></div>
+          <div class="countdown__item"><span class="countdown__num" id="cdSeconds">0</span><span class="countdown__label">Seconds</span></div>
+        </div>
+        <p class="countdown__done" id="countdownDone" hidden>We're married! Thank you for celebrating with us. ❤</p>
+      </div>
+    </section>
+
+    <!-- 3. Our Story -->
+    <section class="section section--pattern" id="story">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="eyebrow">How it began</p>
+          <h2 class="section__title">Our Story</h2>
+          <div class="divider" data-divider></div>
+          <p class="section__intro" id="storyIntro"></p>
+        </header>
+        <ol class="timeline" id="timeline"></ol>
+      </div>
+    </section>
+
+    <!-- 4. Events -->
+    <section class="section section--ivory" id="events">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="eyebrow">Join the festivities</p>
+          <h2 class="section__title">Wedding Events</h2>
+          <div class="divider" data-divider></div>
+        </header>
+        <div class="events" id="eventsGrid"></div>
+      </div>
+    </section>
+
+    <!-- 5. Venue -->
+    <section class="section section--pattern" id="venue">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="eyebrow">Where the magic happens</p>
+          <h2 class="section__title">The Venue</h2>
+          <div class="divider" data-divider></div>
+        </header>
+        <div class="venue reveal">
+          <div class="venue__info">
+            <h3 class="venue__name" id="venueName"></h3>
+            <p class="venue__address" id="venueAddress"></p>
+            <p class="venue__note" id="venueNote"></p>
+            <a class="btn btn--gold" id="venueLink" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C8.1 2 5 5.1 5 9c0 5.2 7 13 7 13s7-7.8 7-13c0-3.9-3.1-7-7-7zm0 9.5a2.5 2.5 0 110-5 2.5 2.5 0 010 5z"/></svg>
+              Open in Google Maps
+            </a>
+          </div>
+          <div class="venue__map" id="venueMap"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Gallery -->
+    <section class="section section--ivory" id="gallery">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="eyebrow">Moments to cherish</p>
+          <h2 class="section__title">Gallery</h2>
+          <div class="divider" data-divider></div>
+        </header>
+        <div class="gallery" id="galleryGrid"></div>
+      </div>
+    </section>
+
+    <!-- 7. Family -->
+    <section class="section section--maroon section--mandala" id="family">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="eyebrow eyebrow--light" id="familyMessage"></p>
+          <h2 class="section__title section__title--light">Our Families</h2>
+          <div class="divider divider--light" data-divider></div>
+        </header>
+        <div class="family" id="familyGrid"></div>
+      </div>
+    </section>
+
+    <!-- 8. RSVP -->
+    <section class="section section--pattern" id="rsvp">
+      <div class="container container--narrow">
+        <header class="section__head reveal">
+          <p class="eyebrow">Will you join us?</p>
+          <h2 class="section__title">RSVP</h2>
+          <div class="divider" data-divider></div>
+          <p class="section__intro" id="rsvpDeadline"></p>
+        </header>
+        <form class="rsvp card reveal" id="rsvpForm" novalidate>
+          <div class="field">
+            <label for="rsvpName">Your name</label>
+            <input type="text" id="rsvpName" name="name" autocomplete="name" placeholder="e.g. Amit Verma" required>
+            <span class="field__error" id="rsvpNameError">Please enter your name</span>
+          </div>
+          <div class="field">
+            <label for="rsvpAttending">Will you attend?</label>
+            <select id="rsvpAttending" name="attending">
+              <option value="yes">Joyfully accept 🎉</option>
+              <option value="no">Regretfully decline</option>
+            </select>
+          </div>
+          <div class="field" data-attending-only>
+            <label for="rsvpGuests">Number of guests (including you)</label>
+            <select id="rsvpGuests" name="guests"></select>
+          </div>
+          <fieldset class="field" data-attending-only>
+            <legend>Which events will you attend?</legend>
+            <div class="chips" id="rsvpEvents"></div>
+          </fieldset>
+          <div class="field">
+            <label for="rsvpMessage">Message for the couple <span class="optional">(optional)</span></label>
+            <textarea id="rsvpMessage" name="message" rows="3" placeholder="Your wishes…"></textarea>
+          </div>
+          <button type="submit" class="btn btn--whatsapp btn--block">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4c-1-1.6-1.5-3.4-1.5-5.2C2.2 6.6 6.6 2.2 12 2.2c2.6 0 5.1 1 6.9 2.9 1.8 1.8 2.9 4.3 2.9 6.9 0 5.4-4.4 9.8-9.8 9.8zm8.4-18.2C18.1 1.3 15.2.1 12 .1 5.5.1.1 5.4.1 12c0 2.1.5 4.1 1.6 5.9L0 24l6.3-1.6c1.7.9 3.7 1.4 5.7 1.4 6.6 0 11.9-5.3 11.9-11.9 0-3.2-1.2-6.2-3.5-8.3z"/></svg>
+            Send RSVP on WhatsApp
+          </button>
+          <a class="btn btn--outline btn--block" id="rsvpGoogleForm" target="_blank" rel="noopener" hidden>RSVP via Google Form</a>
+        </form>
+      </div>
+    </section>
+
+    <!-- 9. Add to Calendar -->
+    <section class="section section--ivory calendar" id="calendar">
+      <div class="container container--narrow">
+        <div class="calendar__card card reveal">
+          <div class="calendar__icon" aria-hidden="true">
+            <span class="calendar__month" id="calMonth"></span>
+            <span class="calendar__day" id="calDay"></span>
+          </div>
+          <h2 class="section__title section__title--sm">Don't Miss It!</h2>
+          <p id="calText"></p>
+          <div class="calendar__actions">
+            <button type="button" class="btn btn--gold" id="calWedding">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 4h-1V2h-2v2H8V2H6v2H5a2 2 0 00-2 2v14a2 2 0 002 2h14a2 2 0 002-2V6a2 2 0 00-2-2zm0 16H5V10h14v10zm-8-8h2v3h3v2h-3v3h-2v-3H8v-2h3v-3z"/></svg>
+              Add Wedding to Calendar
+            </button>
+            <button type="button" class="btn btn--outline" id="calAll">Add All Events</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 10. Footer -->
+  <footer class="footer section--maroon">
+    <div class="container">
+      <div class="footer__mandala" data-mandala></div>
+      <p class="footer__names" id="footerNames"></p>
+      <p class="footer__hashtag" id="footerHashtag"></p>
+      <div class="divider divider--light" data-divider></div>
+      <p class="footer__thanks" id="footerThanks"></p>
+      <ul class="footer__contacts" id="footerContacts"></ul>
+      <button type="button" class="btn btn--outline-light" id="shareBtnFooter">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 16.1c-.8 0-1.4.3-2 .8l-7.1-4.2c.1-.2.1-.5.1-.7s0-.5-.1-.7L16 7.2c.5.5 1.2.8 2 .8 1.7 0 3-1.3 3-3s-1.3-3-3-3-3 1.3-3 3c0 .2 0 .5.1.7L8 9.8C7.5 9.3 6.8 9 6 9c-1.7 0-3 1.3-3 3s1.3 3 3 3c.8 0 1.5-.3 2-.8l7.1 4.2c-.1.2-.1.4-.1.6 0 1.6 1.3 2.9 2.9 2.9s2.9-1.3 2.9-2.9-1.2-2.9-2.8-2.9z"/></svg>
+        Share this invitation
+      </button>
+      <p class="footer__small">Made with love ❤</p>
+    </div>
+  </footer>
+
+  <!-- Floating buttons -->
+  <div class="fab-group">
+    <button type="button" class="fab" id="shareBtn" aria-label="Share invitation">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 16.1c-.8 0-1.4.3-2 .8l-7.1-4.2c.1-.2.1-.5.1-.7s0-.5-.1-.7L16 7.2c.5.5 1.2.8 2 .8 1.7 0 3-1.3 3-3s-1.3-3-3-3-3 1.3-3 3c0 .2 0 .5.1.7L8 9.8C7.5 9.3 6.8 9 6 9c-1.7 0-3 1.3-3 3s1.3 3 3 3c.8 0 1.5-.3 2-.8l7.1 4.2c-.1.2-.1.4-.1.6 0 1.6 1.3 2.9 2.9 2.9s2.9-1.3 2.9-2.9-1.2-2.9-2.8-2.9z"/></svg>
+    </button>
+    <button type="button" class="fab fab--music" id="musicBtn" aria-label="Play music" aria-pressed="false" hidden>
+      <svg class="icon-off" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v10.6A4 4 0 1014 17V7h4V3h-6z"/><path d="M3 3l18 18" stroke="currentColor" stroke-width="2"/></svg>
+      <svg class="icon-on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v10.6A4 4 0 1014 17V7h4V3h-6z"/></svg>
+      <span class="fab__bars" aria-hidden="true"><i></i><i></i><i></i></span>
+    </button>
+  </div>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer" hidden>
+    <button type="button" class="lightbox__close" id="lbClose" aria-label="Close">&times;</button>
+    <button type="button" class="lightbox__nav lightbox__nav--prev" id="lbPrev" aria-label="Previous image">&#8249;</button>
+    <figure class="lightbox__figure">
+      <img id="lbImg" alt="">
+      <figcaption id="lbCaption"></figcaption>
+    </figure>
+    <button type="button" class="lightbox__nav lightbox__nav--next" id="lbNext" aria-label="Next image">&#8250;</button>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <noscript><p style="padding:2rem;text-align:center">Please enable JavaScript to view this wedding invitation.</p></noscript>
+
+  <script src="js/config.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
