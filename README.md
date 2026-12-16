@@ -22,13 +22,13 @@ The values you'll most likely change:
 
 | What | Where in config.js |
 |---|---|
-| Names | `couple.groom.name`, `couple.bride.name`, `couple.initials` |
-| Wedding date and time (drives the countdown) | `wedding.date: "2027-02-12"`, `wedding.time: "19:00"` |
-| Each function (Haldi, Mehndi…) | the `events: [ … ]` list. Copy or delete a `{ … },` block to add or remove an event |
-| Venue map | `venue.mapEmbedUrl`: replace the place name in `https://www.google.com/maps?q=Your+Venue+City&output=embed` |
+| Both couples' names & initials | `couples[0]` & `couples[1]` (`groom.name`, `bride.name`, `initials`) |
+| Separate wedding dates, times & venues (drives countdowns, venues & calendar) | `couples[0].wedding` & `couples[1].wedding` (`date`, `time`, `venue`, `mapEmbedUrl`) |
+| Each couple's story timeline | `couples[0].story` & `couples[1].story` |
+| Each function (Haldi, Mehndi, Sangeet…) | the `events: [ … ]` list (`couple: "couple1"`, `"couple2"`, or `"both"`) |
 | RSVP WhatsApp number | `rsvp.whatsappNumber`: country code + number, digits only, e.g. `"919876543210"` |
 | Google Form (optional) | `rsvp.googleFormUrl`: paste the form link, or leave `""` to hide the button |
-| Family names | `family.groomSide.members`, `family.brideSide.members` |
+| Family names (common grooms' family + each bride's family) | `family.groomSide`, `family.brideSides[0]` & `family.brideSides[1]` |
 | Phone numbers in the footer | `contacts` |
 | Hashtag | `footer.hashtag` |
 
