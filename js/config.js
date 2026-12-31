@@ -61,7 +61,7 @@ const WEDDING_CONFIG = {
               en: "Celebrations begin with Peela Chawal (21 Jan, 7:15 AM) and Lagna-Tika (23 Jan, 4:15 PM) at Laxmi Vihar, Rampura Road, Sanganer.",
               hi: "शुभ वैवाहिक कार्यक्रमों की शुरुआत पीला चावल (21 जनवरी, प्रातः 7:15 बजे) और लग्न-टीका (23 जनवरी, सायं 4:15 बजे) के साथ निवास स्थान सांगानेर में होगी।"
             },
-            image: "https://images.unsplash.com/photo-1532712938310-34cb3982ef74?w=900&q=70&auto=format&fit=crop"
+            image: "assets/images/nitin-pooja-4.jpg"
           },
           {
             title: { en: "Mangal Parinay at Manbhar Palace", hi: "मंगल परिणय — मनभर पैलेस" },
@@ -70,7 +70,7 @@ const WEDDING_CONFIG = {
               en: "Following Baan Sakdi, Chak Pujan, Haldi-Mehndi and Bindori, Nitin's Baraat proceeds to Manbhar Palace, Sanganer for the sacred pheras with Pooja.",
               hi: "बान साकड़ी, चाक पूजन, हल्दी-मेहन्दी व बिन्दोरी के पश्चात् 27 जनवरी को बारात मनभर पैलेस, सांगानेर प्रस्थान करेगी एवं शुभलग्नानुसार पाणिग्रहण संस्कार सम्पन्न होगा।"
             },
-            image: "https://images.unsplash.com/photo-1515934751635-c81c6bc9a2d8?w=900&q=70&auto=format&fit=crop"
+            image: "assets/images/nitin-pooja-6.jpg"
           }
         ]
       }
@@ -384,17 +384,21 @@ const WEDDING_CONFIG = {
      --------------------------------------------------------------- */
   gallery: [
     { src: "assets/images/tarun-prachi.jpg", thumb: "assets/images/tarun-prachi-thumb.jpg", alt: { en: "Tarun & Prachi — pink arches portrait", hi: "तरूण एवं प्राची — गुलाबी मेहराब" } },
-    { src: "assets/images/tarun-prachi-2.jpg", thumb: "assets/images/tarun-prachi-2-thumb.jpg", alt: { en: "Tarun & Prachi — joyful moments", hi: "तरूण एवं प्राची — स्नेहमय पल" } },
+    { src: "assets/images/nitin-pooja-3.jpg", thumb: "assets/images/nitin-pooja-3-thumb.jpg", alt: { en: "Nitin & Pooja — forever together", hi: "नितिन एवं पूजा — जीवनभर का साथ" } },
     { src: "assets/images/tarun-prachi-3.jpg", thumb: "assets/images/tarun-prachi-3-thumb.jpg", alt: { en: "Tarun & Prachi — forever together", hi: "तरूण एवं प्राची — जीवनभर का साथ" } },
-    { src: "assets/images/tarun-prachi-5.jpg", thumb: "assets/images/tarun-prachi-5-thumb.jpg", alt: { en: "Tarun & Prachi — hand in hand", hi: "तरूण एवं प्राची — साथ-साथ" } },
+    { src: "assets/images/nitin-pooja-2.jpg", thumb: "assets/images/nitin-pooja-2-thumb.jpg", alt: { en: "Nitin & Pooja — celebration toast", hi: "नितिन एवं पूजा — उत्सव के पल" } },
+    { src: "assets/images/nitin-pooja-6.jpg", thumb: "assets/images/nitin-pooja-6-thumb.jpg", alt: { en: "Nitin & Pooja — traditional royal attire", hi: "नितिन एवं पूजा — पारंपरिक राजसी श्रृंगार" } },
+    { src: "assets/images/tarun-prachi-2.jpg", thumb: "assets/images/tarun-prachi-2-thumb.jpg", alt: { en: "Tarun & Prachi — joyful moments", hi: "तरूण एवं प्राची — स्नेहमय पल" } },
     { src: "assets/images/tarun-prachi-4.jpg", thumb: "assets/images/tarun-prachi-4-thumb.jpg", alt: { en: "Tarun & Prachi — heritage steps", hi: "तरूण एवं प्राची — राजसी अंदाज़" } },
-    { src: "https://images.unsplash.com/photo-1477587458883-47145ed94245?w=1600&q=75&auto=format", thumb: "https://images.unsplash.com/photo-1477587458883-47145ed94245?w=600&q=65&auto=format", alt: { en: "Jaipur heritage", hi: "गुलाबी नगरी जयपुर" } },
-    { src: "assets/images/tarun-prachi-6.jpg", thumb: "assets/images/tarun-prachi-6-thumb.jpg", alt: { en: "Tarun & Prachi — golden frame", hi: "तरूण एवं प्राची — सुनहरी यादें" } },
-    { src: "https://images.unsplash.com/photo-1604017011826-d3b4c23f8914?w=1600&q=75&auto=format", thumb: "https://images.unsplash.com/photo-1604017011826-d3b4c23f8914?w=600&q=65&auto=format", alt: { en: "Nitin & Pooja — sunset portrait", hi: "नितिन एवं पूजा — मंगल पल" } },
+    { src: "assets/images/tarun-prachi-5.jpg", thumb: "assets/images/tarun-prachi-5-thumb.jpg", alt: { en: "Tarun & Prachi — hand in hand", hi: "तरूण एवं प्राची — साथ-साथ" } },
     { src: "https://images.unsplash.com/photo-1587271407850-8d438ca9fdf2?w=1600&q=75&auto=format", thumb: "https://images.unsplash.com/photo-1587271407850-8d438ca9fdf2?w=600&q=65&auto=format", alt: { en: "Royal mandap decorations", hi: "भव्य विवाह मंडप सजावट" } },
-    { src: "https://images.unsplash.com/photo-1600685890506-593fdf55949b?w=1600&q=75&auto=format", thumb: "https://images.unsplash.com/photo-1600685890506-593fdf55949b?w=600&q=65&auto=format", alt: { en: "Traditional bridal jewellery", hi: "पारंपरिक आभूषण" } },
-    { src: "https://images.unsplash.com/photo-1610173827043-9db50e0d8ef9?w=1600&q=75&auto=format", thumb: "https://images.unsplash.com/photo-1610173827043-9db50e0d8ef9?w=600&q=65&auto=format", alt: { en: "Bridal elegance in crimson lehenga", hi: "राजसी वधु श्रृंगार" } },
-    { src: "https://images.unsplash.com/photo-1555244162-803834f70033?w=1600&q=75&auto=format", thumb: "https://images.unsplash.com/photo-1555244162-803834f70033?w=600&q=65&auto=format", alt: { en: "Royal reception feast", hi: "आशीर्वाद एवं प्रीतिभोज" } }
+    { src: "assets/images/nitin-pooja-4.jpg", thumb: "assets/images/nitin-pooja-4-thumb.jpg", alt: { en: "Nitin & Pooja — timeless bond", hi: "नितिन एवं पूजा — अटूट बंधन" } },
+    { src: "assets/images/nitin-pooja-1.jpg", thumb: "assets/images/nitin-pooja-1-thumb.jpg", alt: { en: "Nitin & Pooja — outdoor shoot", hi: "नितिन एवं पूजा — यादगार पल" } },
+    { src: "assets/images/tarun-prachi-6.jpg", thumb: "assets/images/tarun-prachi-6-thumb.jpg", alt: { en: "Tarun & Prachi — golden frame", hi: "तरूण एवं प्राची — सुनहरी यादें" } },
+    { src: "assets/images/nitin-pooja-5.jpg", thumb: "assets/images/nitin-pooja-5-thumb.jpg", alt: { en: "Nitin & Pooja — grand steps", hi: "नितिन एवं पूजा — मंगल पल" } },
+    { src: "https://images.unsplash.com/photo-1477587458883-47145ed94245?w=1600&q=75&auto=format", thumb: "https://images.unsplash.com/photo-1477587458883-47145ed94245?w=600&q=65&auto=format", alt: { en: "Jaipur heritage", hi: "गुलाबी नगरी जयपुर" } },
+    { src: "https://images.unsplash.com/photo-1555244162-803834f70033?w=1600&q=75&auto=format", thumb: "https://images.unsplash.com/photo-1555244162-803834f70033?w=600&q=65&auto=format", alt: { en: "Royal reception feast", hi: "आशीर्वाद एवं प्रीतिभोज" } },
+    { src: "assets/images/nitin-pooja-7.jpg", thumb: "assets/images/nitin-pooja-7-thumb.jpg", alt: { en: "Nitin & Pooja — ethnic elegance", hi: "नितिन एवं पूजा — सस्नेह साथ" } }
   ],
 
   /* ---------------------------------------------------------------
