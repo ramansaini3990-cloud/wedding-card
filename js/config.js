@@ -124,7 +124,7 @@ const WEDDING_CONFIG = {
               en: "Festivities commence with Baan Sakdi (29 Jan, 8:15 AM), followed by Chak Pujan, Haldi-Mehndi and Bhaat (Pehrawani) on 30 Jan.",
               hi: "29 जनवरी को बान साकड़ी (प्रातः 8:15 बजे) तथा 30 जनवरी को चाक पूजन, हल्दी-मेहन्दी और भात (पहरावणी) कार्यक्रम सम्पन्न होंगे।"
             },
-            image: "https://images.unsplash.com/photo-1520854221256-17451cc331bf?w=900&q=70&auto=format&fit=crop"
+            image: "assets/images/tarun-prachi.jpg"
           },
           {
             title: { en: "Mangal Parinay at R.C. Dukya Garden", hi: "मंगल परिणय — आर.सी. डुक्या गार्डन" },
@@ -383,9 +383,9 @@ const WEDDING_CONFIG = {
      7. GALLERY
      --------------------------------------------------------------- */
   gallery: [
-    { src: "https://images.unsplash.com/photo-1610173827043-9db50e0d8ef9?w=1600&q=75&auto=format", thumb: "https://images.unsplash.com/photo-1610173827043-9db50e0d8ef9?w=600&q=65&auto=format", alt: { en: "Bridal elegance in crimson lehenga", hi: "राजसी वधु श्रृंगार" } },
+    { src: "assets/images/tarun-prachi.jpg", thumb: "assets/images/tarun-prachi-thumb.jpg", alt: { en: "Tarun & Prachi — forever together", hi: "तरूण एवं प्राची — जीवनभर का साथ" } },
     { src: "https://images.unsplash.com/photo-1477587458883-47145ed94245?w=1600&q=75&auto=format", thumb: "https://images.unsplash.com/photo-1477587458883-47145ed94245?w=600&q=65&auto=format", alt: { en: "Jaipur heritage", hi: "गुलाबी नगरी जयपुर" } },
-    { src: "https://images.unsplash.com/photo-1520854221256-17451cc331bf?w=1600&q=75&auto=format", thumb: "https://images.unsplash.com/photo-1520854221256-17451cc331bf?w=600&q=65&auto=format", alt: { en: "Tarun & Prachi — forever together", hi: "तरूण एवं प्राची — जीवनभर का साथ" } },
+    { src: "https://images.unsplash.com/photo-1610173827043-9db50e0d8ef9?w=1600&q=75&auto=format", thumb: "https://images.unsplash.com/photo-1610173827043-9db50e0d8ef9?w=600&q=65&auto=format", alt: { en: "Bridal elegance in crimson lehenga", hi: "राजसी वधु श्रृंगार" } },
     { src: "https://images.unsplash.com/photo-1587271407850-8d438ca9fdf2?w=1600&q=75&auto=format", thumb: "https://images.unsplash.com/photo-1587271407850-8d438ca9fdf2?w=600&q=65&auto=format", alt: { en: "Royal mandap decorations", hi: "भव्य विवाह मंडप सजावट" } },
     { src: "https://images.unsplash.com/photo-1600685890506-593fdf55949b?w=1600&q=75&auto=format", thumb: "https://images.unsplash.com/photo-1600685890506-593fdf55949b?w=600&q=65&auto=format", alt: { en: "Traditional bridal jewellery", hi: "पारंपरिक आभूषण" } },
     { src: "https://images.unsplash.com/photo-1606800052052-a08af7148866?w=1600&q=75&auto=format", thumb: "https://images.unsplash.com/photo-1606800052052-a08af7148866?w=600&q=65&auto=format", alt: { en: "Wedding rings", hi: "सगाई की अंगूठियाँ" } },
