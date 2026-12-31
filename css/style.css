@@ -631,6 +631,8 @@ html[lang="hi"] .nav__menu a {
 .footer__contacts strong { display: block; font-weight: 500; font-size: 15px; line-height: 1.3; }
 .footer__contacts small { display: block; font-size: 12px; opacity: .75; }
 .footer__small { font-size: 12px; opacity: .55; margin: 26px 0 0; letter-spacing: .1em; }
+.footer__promo { font-size: 12px; opacity: .78; margin: 10px 0 0; color: var(--gold-light); }
+.footer__promo a { color: var(--gold-light); font-weight: 600; text-decoration: underline; }
 
 /* ---------- Floating buttons ---------- */
 .fab-group {
