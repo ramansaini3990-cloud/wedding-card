@@ -133,7 +133,7 @@ const WEDDING_CONFIG = {
               en: "Tarun's Baraat departs Laxmi Vihar at 4:15 PM for R.C. Dukya Garden, Diggi Road, Sanganer for the sacred Panigrahan Sanskar with Prachi.",
               hi: "31 जनवरी को निकासी सायं 4:15 बजे होकर बारात आर.सी. डुक्या गार्डन, डिग्गी रोड प्रस्थान करेगी व शुभलग्नानुसार पाणिग्रहण संस्कार होगा।"
             },
-            image: "https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?w=900&q=70&auto=format&fit=crop"
+            image: "assets/images/tarun-prachi-3.jpg"
           }
         ]
       }
@@ -383,18 +383,18 @@ const WEDDING_CONFIG = {
      7. GALLERY
      --------------------------------------------------------------- */
   gallery: [
-    { src: "assets/images/tarun-prachi.jpg", thumb: "assets/images/tarun-prachi-thumb.jpg", alt: { en: "Tarun & Prachi — forever together", hi: "तरूण एवं प्राची — जीवनभर का साथ" } },
+    { src: "assets/images/tarun-prachi.jpg", thumb: "assets/images/tarun-prachi-thumb.jpg", alt: { en: "Tarun & Prachi — pink arches portrait", hi: "तरूण एवं प्राची — गुलाबी मेहराब" } },
+    { src: "assets/images/tarun-prachi-2.jpg", thumb: "assets/images/tarun-prachi-2-thumb.jpg", alt: { en: "Tarun & Prachi — joyful moments", hi: "तरूण एवं प्राची — स्नेहमय पल" } },
+    { src: "assets/images/tarun-prachi-3.jpg", thumb: "assets/images/tarun-prachi-3-thumb.jpg", alt: { en: "Tarun & Prachi — forever together", hi: "तरूण एवं प्राची — जीवनभर का साथ" } },
+    { src: "assets/images/tarun-prachi-5.jpg", thumb: "assets/images/tarun-prachi-5-thumb.jpg", alt: { en: "Tarun & Prachi — hand in hand", hi: "तरूण एवं प्राची — साथ-साथ" } },
+    { src: "assets/images/tarun-prachi-4.jpg", thumb: "assets/images/tarun-prachi-4-thumb.jpg", alt: { en: "Tarun & Prachi — heritage steps", hi: "तरूण एवं प्राची — राजसी अंदाज़" } },
     { src: "https://images.unsplash.com/photo-1477587458883-47145ed94245?w=1600&q=75&auto=format", thumb: "https://images.unsplash.com/photo-1477587458883-47145ed94245?w=600&q=65&auto=format", alt: { en: "Jaipur heritage", hi: "गुलाबी नगरी जयपुर" } },
-    { src: "https://images.unsplash.com/photo-1610173827043-9db50e0d8ef9?w=1600&q=75&auto=format", thumb: "https://images.unsplash.com/photo-1610173827043-9db50e0d8ef9?w=600&q=65&auto=format", alt: { en: "Bridal elegance in crimson lehenga", hi: "राजसी वधु श्रृंगार" } },
+    { src: "assets/images/tarun-prachi-6.jpg", thumb: "assets/images/tarun-prachi-6-thumb.jpg", alt: { en: "Tarun & Prachi — golden frame", hi: "तरूण एवं प्राची — सुनहरी यादें" } },
+    { src: "https://images.unsplash.com/photo-1604017011826-d3b4c23f8914?w=1600&q=75&auto=format", thumb: "https://images.unsplash.com/photo-1604017011826-d3b4c23f8914?w=600&q=65&auto=format", alt: { en: "Nitin & Pooja — sunset portrait", hi: "नितिन एवं पूजा — मंगल पल" } },
     { src: "https://images.unsplash.com/photo-1587271407850-8d438ca9fdf2?w=1600&q=75&auto=format", thumb: "https://images.unsplash.com/photo-1587271407850-8d438ca9fdf2?w=600&q=65&auto=format", alt: { en: "Royal mandap decorations", hi: "भव्य विवाह मंडप सजावट" } },
     { src: "https://images.unsplash.com/photo-1600685890506-593fdf55949b?w=1600&q=75&auto=format", thumb: "https://images.unsplash.com/photo-1600685890506-593fdf55949b?w=600&q=65&auto=format", alt: { en: "Traditional bridal jewellery", hi: "पारंपरिक आभूषण" } },
-    { src: "https://images.unsplash.com/photo-1606800052052-a08af7148866?w=1600&q=75&auto=format", thumb: "https://images.unsplash.com/photo-1606800052052-a08af7148866?w=600&q=65&auto=format", alt: { en: "Wedding rings", hi: "सगाई की अंगूठियाँ" } },
-    { src: "https://images.unsplash.com/photo-1599661046289-e31897846e41?w=1600&q=75&auto=format", thumb: "https://images.unsplash.com/photo-1599661046289-e31897846e41?w=600&q=65&auto=format", alt: { en: "Amer Fort, Jaipur", hi: "आमेर दुर्ग, जयपुर" } },
-    { src: "https://images.unsplash.com/photo-1604017011826-d3b4c23f8914?w=1600&q=75&auto=format", thumb: "https://images.unsplash.com/photo-1604017011826-d3b4c23f8914?w=600&q=65&auto=format", alt: { en: "Nitin & Pooja — sunset portrait", hi: "नितिन एवं पूजा — मंगल पल" } },
-    { src: "https://images.unsplash.com/photo-1469371670807-013ccf25f16a?w=1600&q=75&auto=format", thumb: "https://images.unsplash.com/photo-1469371670807-013ccf25f16a?w=600&q=65&auto=format", alt: { en: "Floral aisle decor", hi: "पुष्प सजावट" } },
-    { src: "https://images.unsplash.com/photo-1555244162-803834f70033?w=1600&q=75&auto=format", thumb: "https://images.unsplash.com/photo-1555244162-803834f70033?w=600&q=65&auto=format", alt: { en: "Royal reception feast", hi: "आशीर्वाद एवं प्रीतिभोज" } },
-    { src: "https://images.unsplash.com/photo-1529636798458-92182e662485?w=1600&q=75&auto=format", thumb: "https://images.unsplash.com/photo-1529636798458-92182e662485?w=600&q=65&auto=format", alt: { en: "Floral mandap arch", hi: "पुष्प तोरण द्वार" } },
-    { src: "https://images.unsplash.com/photo-1525258946800-98cfd641d0de?w=1600&q=75&auto=format", thumb: "https://images.unsplash.com/photo-1525258946800-98cfd641d0de?w=600&q=65&auto=format", alt: { en: "Celebration florals", hi: "उत्सव के रंग" } }
+    { src: "https://images.unsplash.com/photo-1610173827043-9db50e0d8ef9?w=1600&q=75&auto=format", thumb: "https://images.unsplash.com/photo-1610173827043-9db50e0d8ef9?w=600&q=65&auto=format", alt: { en: "Bridal elegance in crimson lehenga", hi: "राजसी वधु श्रृंगार" } },
+    { src: "https://images.unsplash.com/photo-1555244162-803834f70033?w=1600&q=75&auto=format", thumb: "https://images.unsplash.com/photo-1555244162-803834f70033?w=600&q=65&auto=format", alt: { en: "Royal reception feast", hi: "आशीर्वाद एवं प्रीतिभोज" } }
   ],
 
   /* ---------------------------------------------------------------
