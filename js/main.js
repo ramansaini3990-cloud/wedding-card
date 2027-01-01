@@ -345,7 +345,7 @@
     $$("[data-divider]").forEach(function (el) { el.innerHTML = DIVIDER_SVG; });
     $("#loaderMandala").innerHTML = mandalaSVG();
     document.documentElement.style.setProperty("--mandala-bg",
-      'url("data:image/svg+xml,' + encodeURIComponent(mandalaSVG("#e8cf8a")) + '")');
+      'url("data:image/svg+xml,' + encodeURIComponent(mandalaSVG("#f5d78c")) + '")');
   }
 
   /* ---------------- Render: basics ---------------- */
@@ -364,9 +364,9 @@
       if (md) md.setAttribute("content", t(C.site.description));
     }
 
-    var fav = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><circle cx="32" cy="32" r="31" fill="#6e1423"/>' +
-      '<circle cx="32" cy="32" r="27" fill="none" stroke="#c9a14a" stroke-width="1.5"/>' +
-      '<text x="32" y="39" text-anchor="middle" font-family="Georgia,serif" font-style="italic" font-size="' + (favText.length > 3 ? 15 : 22) + '" fill="#e8cf8a">' + esc(favText) + "</text></svg>";
+    var fav = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><circle cx="32" cy="32" r="31" fill="#9e1946"/>' +
+      '<circle cx="32" cy="32" r="27" fill="none" stroke="#e0a938" stroke-width="1.5"/>' +
+      '<text x="32" y="39" text-anchor="middle" font-family="Georgia,serif" font-style="italic" font-size="' + (favText.length > 3 ? 15 : 22) + '" fill="#f5d78c">' + esc(favText) + "</text></svg>";
     $("#favicon").setAttribute("href", "data:image/svg+xml," + encodeURIComponent(fav));
 
     setText("loaderInitials", initials);

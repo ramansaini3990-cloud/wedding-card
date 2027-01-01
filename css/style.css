@@ -3,16 +3,16 @@
    Colours are defined once below; change them here to re-theme the site.
    ===================================================================== */
 :root {
-  --maroon: #6e1423;
-  --maroon-dark: #4a0c17;
-  --maroon-deep: #330810;
-  --gold: #c9a14a;
-  --gold-light: #e8cf8a;
-  --gold-dark: #9c7a2e;
-  --ivory: #fbf6ec;
-  --ivory-dark: #f3e9d5;
-  --ink: #3b2a24;
-  --muted: #7a655b;
+  --maroon: #9e1946;
+  --maroon-dark: #7a1034;
+  --maroon-deep: #5e0b27;
+  --gold: #e0a938;
+  --gold-light: #f5d78c;
+  --gold-dark: #b3811e;
+  --ivory: #fdf6f8;
+  --ivory-dark: #f7e5ec;
+  --ink: #3d1d29;
+  --muted: #7d5463;
   --white: #fff;
   --whatsapp: #1fa855;
 
@@ -21,8 +21,8 @@
   --font-sans: "Poppins", "Noto Sans Devanagari", system-ui, -apple-system, "Segoe UI", sans-serif;
 
   --radius: 14px;
-  --shadow: 0 10px 30px -12px rgba(74, 12, 23, .28);
-  --shadow-lg: 0 22px 50px -18px rgba(74, 12, 23, .45);
+  --shadow: 0 10px 30px -12px rgba(122, 16, 52, .28);
+  --shadow-lg: 0 22px 50px -18px rgba(122, 16, 52, .45);
   --nav-h: 62px;
   --ease: cubic-bezier(.22, .8, .3, 1);
 }
@@ -80,7 +80,7 @@ button { font: inherit; cursor: pointer; }
   transition: background .4s, box-shadow .4s, height .3s;
 }
 .nav.is-solid {
-  background: rgba(74, 12, 23, .96);
+  background: rgba(122, 16, 52, .96);
   box-shadow: 0 4px 20px rgba(0,0,0,.18);
   /* no backdrop-filter here: it would trap the full-screen mobile menu inside the bar */
 }
@@ -93,7 +93,7 @@ button { font: inherit; cursor: pointer; }
 }
 .lang-switch {
   display: inline-flex; align-items: center; padding: 2px; border-radius: 30px;
-  border: 1px solid rgba(232,207,138,.55); background: rgba(51,8,16,.55);
+  border: 1px solid rgba(245,215,140,.55); background: rgba(94,11,39,.55);
 }
 .lang-switch__btn {
   border: 0; background: transparent; color: var(--gold-light);
@@ -208,8 +208,8 @@ html[lang="hi"] .nav__menu a {
 .hero__overlay {
   position: absolute; inset: 0; z-index: -2;
   background:
-    radial-gradient(ellipse at center, rgba(51,8,16,.45) 0%, rgba(51,8,16,.82) 75%),
-    linear-gradient(to bottom, rgba(20,4,8,.55), rgba(51,8,16,.35) 40%, rgba(51,8,16,.9));
+    radial-gradient(ellipse at center, rgba(94,11,39,.45) 0%, rgba(94,11,39,.82) 75%),
+    linear-gradient(to bottom, rgba(45,6,20,.55), rgba(94,11,39,.35) 40%, rgba(94,11,39,.9));
 }
 .hero__mandala { position: absolute; z-index: -1; width: 300px; height: 300px; color: var(--gold); opacity: .22; animation: spin 90s linear infinite; }
 .hero__mandala--tl { top: -110px; left: -110px; }
@@ -389,7 +389,7 @@ html[lang="hi"] .nav__menu a {
 .filter-pill:hover { transform: translateY(-1px); border-color: var(--maroon); }
 .filter-pill.is-active {
   background: var(--maroon); border-color: var(--maroon); color: var(--gold-light);
-  box-shadow: 0 8px 18px -8px rgba(74,12,23,.5);
+  box-shadow: 0 8px 18px -8px rgba(122,16,52,.5);
 }
 .couple-badge {
   display: inline-block; padding: 4px 12px; border-radius: 20px;
@@ -520,7 +520,7 @@ html[lang="hi"] .nav__menu a {
 .gallery__item {
   display: block; width: 100%; height: 100%; margin: 0; padding: 0; border: 0; background: var(--ivory-dark);
   border-radius: 10px; overflow: hidden; position: relative;
-  box-shadow: 0 6px 18px -10px rgba(74,12,23,.4);
+  box-shadow: 0 6px 18px -10px rgba(122,16,52,.4);
 }
 .gallery__item:nth-child(6n+1), .gallery__item:nth-child(6n+5) { grid-row: span 2; }
 @media (min-width: 1000px) { .gallery__item:nth-child(6n+3) { grid-column: span 2; } }
@@ -528,7 +528,7 @@ html[lang="hi"] .nav__menu a {
 .gallery__item::after {
   content: "+"; position: absolute; inset: 0; display: grid; place-items: center;
   font-size: 40px; font-weight: 300; color: var(--white);
-  background: linear-gradient(to top, rgba(74,12,23,.7), rgba(74,12,23,.15)); opacity: 0; transition: opacity .4s;
+  background: linear-gradient(to top, rgba(122,16,52,.7), rgba(122,16,52,.15)); opacity: 0; transition: opacity .4s;
 }
 .gallery__item:hover img { transform: scale(1.07); }
 .gallery__item:hover::after, .gallery__item:focus-visible::after { opacity: 1; }
@@ -644,7 +644,7 @@ html[lang="hi"] .nav__menu a {
 .fab {
   width: 50px; height: 50px; border-radius: 50%; border: 1px solid var(--gold-light);
   background: linear-gradient(145deg, var(--maroon), var(--maroon-deep)); color: var(--gold-light);
-  display: grid; place-items: center; box-shadow: 0 8px 22px -6px rgba(51,8,16,.6);
+  display: grid; place-items: center; box-shadow: 0 8px 22px -6px rgba(94,11,39,.6);
   transition: transform .25s var(--ease); position: relative;
 }
 .fab:hover { transform: scale(1.08); }
